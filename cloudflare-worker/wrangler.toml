@@ -1,0 +1,8 @@
+name = "woodtrack-vision"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+# OPENAI_API_KEY must be set as a secret:
+#   npx wrangler secret put OPENAI_API_KEY
